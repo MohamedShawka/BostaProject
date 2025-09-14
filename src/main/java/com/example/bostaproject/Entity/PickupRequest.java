@@ -22,7 +22,6 @@ public class PickupRequest {
     @Column(name = "shipment")
     private List<String> shipments;
 
-    // Getters & Setters
     public Long getId() { return id; }
     public void setId(Long id) { this.id = id; }
 
